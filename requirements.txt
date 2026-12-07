@@ -1,0 +1,12 @@
+pypdf>=4.0
+rank-bm25>=0.2.2
+sentence-transformers>=2.7
+faiss-cpu>=1.8
+numpy>=1.26
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+streamlit>=1.33
+requests>=2.31
+anthropic>=0.30
+pytest>=8.0
