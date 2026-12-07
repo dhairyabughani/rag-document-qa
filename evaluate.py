@@ -16,12 +16,17 @@ from app.ingest import STRATEGIES
 from app.pipeline import RAGPipeline
 
 
+def _norm(s: str) -> str:
+    """Lowercase and collapse all whitespace (PDF line breaks must not break phrase matching)."""
+    return " ".join(s.lower().split())
+
+
 def evaluate(pipeline: RAGPipeline, qa: list[dict], mode: str, k: int) -> dict:
     hits, rr = 0, 0.0
     for item in qa:
         results = pipeline.retriever.search(item["question"], top_k=k, mode=mode)
-        needle = item["answer_contains"].lower()
-        rank = next((i for i, (c, _) in enumerate(results, 1) if needle in c.text.lower()), None)
+        needle = _norm(item["answer_contains"])
+        rank = next((i for i, (c, _) in enumerate(results, 1) if needle in _norm(c.text)), None)
         if rank:
             hits += 1
             rr += 1.0 / rank

@@ -1,7 +1,0 @@
-Reciprocal rank fusion (RRF) is a rank aggregation method. It combines several ranked lists
-by summing 1 / (k + rank) for every document across lists, which rewards documents that
-appear near the top of multiple rankings without needing score normalisation.
-
-BM25 is a bag-of-words ranking function based on term frequency and inverse document
-frequency. Dense retrieval embeds queries and passages into vectors and compares them with
-cosine similarity, which captures semantic matches that BM25 misses.

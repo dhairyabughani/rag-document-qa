@@ -1,3 +1,222 @@
 [
-  {"question": "What is reciprocal rank fusion?", "answer_contains": "reciprocal rank fusion"}
+  {
+    "question": "Which kind of learning needs every training input to come with its correct output?",
+    "answer_contains": "labelled examples"
+  },
+  {
+    "question": "Name a popular algorithm used to group unlabelled points into clusters.",
+    "answer_contains": "k-means"
+  },
+  {
+    "question": "What is the usual symptom when a model learns the noise in its training set?",
+    "answer_contains": "memorises the training data"
+  },
+  {
+    "question": "Which penalty type produces models where many coefficients become exactly zero?",
+    "answer_contains": "sparse weights"
+  },
+  {
+    "question": "How does k-fold evaluation obtain a more dependable performance estimate than one split?",
+    "answer_contains": "k equal folds"
+  },
+  {
+    "question": "Which metric measures how many of the items flagged as positive were really positive?",
+    "answer_contains": "predicted positives"
+  },
+  {
+    "question": "Which metric tells us how many of the real cases were caught, and is crucial in medical screening?",
+    "answer_contains": "actual positives"
+  },
+  {
+    "question": "How are precision and recall merged into a single balanced score?",
+    "answer_contains": "harmonic mean"
+  },
+  {
+    "question": "In which direction does the optimiser move the parameters to reduce the loss?",
+    "answer_contains": "negative gradient"
+  },
+  {
+    "question": "What can happen if the step size of training is chosen too large?",
+    "answer_contains": "diverge"
+  },
+  {
+    "question": "How does this ensemble make its individual decision trees different from each other?",
+    "answer_contains": "random subset of features"
+  },
+  {
+    "question": "In which ensemble method does every new learner try to correct the mistakes of earlier ones?",
+    "answer_contains": "previous errors"
+  },
+  {
+    "question": "Which text weighting scheme lowers the importance of very common words across a collection?",
+    "answer_contains": "inverse document frequency"
+  },
+  {
+    "question": "Which search ranking function uses saturation and penalises documents for being too long?",
+    "answer_contains": "length normalisation"
+  },
+  {
+    "question": "Which method learned dense word vectors by predicting a word from its surrounding words?",
+    "answer_contains": "Word2Vec"
+  },
+  {
+    "question": "Which 2017 architecture dropped recurrence in favour of self-attention?",
+    "answer_contains": "Attention Is All You Need"
+  },
+  {
+    "question": "How is the BERT encoder pre-trained by hiding words and predicting them?",
+    "answer_contains": "masked language modelling"
+  },
+  {
+    "question": "Which technique keeps the base model frozen and trains only small added adapter matrices?",
+    "answer_contains": "low-rank matrices"
+  },
+  {
+    "question": "Why does supplying retrieved passages to the language model make answers more trustworthy?",
+    "answer_contains": "hallucination"
+  },
+  {
+    "question": "Which library from Facebook AI Research is used for similarity search over embeddings?",
+    "answer_contains": "FAISS"
+  },
+  {
+    "question": "Which procedure obtains weight gradients by working backwards from the output layer through the layers?",
+    "answer_contains": "chain rule"
+  },
+  {
+    "question": "Which popular hidden-layer activation returns nothing for every value below zero?",
+    "answer_contains": "zero for negative inputs"
+  },
+  {
+    "question": "What output-layer function converts raw class scores into a probability distribution?",
+    "answer_contains": "sum to one"
+  },
+  {
+    "question": "Which regularisation trick temporarily disables random neurons while training so they cannot rely on each other?",
+    "answer_contains": "co-adapting"
+  },
+  {
+    "question": "Which technique standardises layer activations using statistics of the current group of samples?",
+    "answer_contains": "mean and variance"
+  },
+  {
+    "question": "What lets image networks detect edges by moving small trainable windows over a picture?",
+    "answer_contains": "learnable filters"
+  },
+  {
+    "question": "Which recurrent cell retains information over long sequences using forget and output gates?",
+    "answer_contains": "forget and output gates"
+  },
+  {
+    "question": "What difficulty makes the first layers of a very deep network learn slowly because error signals become tiny?",
+    "answer_contains": "shrink exponentially"
+  },
+  {
+    "question": "Which optimiser adapts each parameter's step using moving averages of the gradient and squared gradient?",
+    "answer_contains": "running averages"
+  },
+  {
+    "question": "What is it called when we begin from a network already trained on a huge dataset rather than from scratch?",
+    "answer_contains": "pre-trained on a large dataset"
+  },
+  {
+    "question": "Which technique produces additional training pictures by flipping or cropping the existing ones?",
+    "answer_contains": "label-preserving"
+  },
+  {
+    "question": "Which data structure maps each word to the documents containing it so lookups are fast?",
+    "answer_contains": "list of documents that contain it"
+  },
+  {
+    "question": "Which preprocessing step reduces word variants to a shared root by cutting off suffixes?",
+    "answer_contains": "chops word endings"
+  },
+  {
+    "question": "What are extremely frequent words like of and and called during search preprocessing?",
+    "answer_contains": "function words"
+  },
+  {
+    "question": "Which measure compares vectors by direction and ignores how long they are?",
+    "answer_contains": "angle between them"
+  },
+  {
+    "question": "Which link-analysis algorithm, first used by Google, scores pages with a model of someone clicking links at random?",
+    "answer_contains": "random surfer"
+  },
+  {
+    "question": "Which ranking metric lowers the credit for relevant items logarithmically as they appear lower in the list?",
+    "answer_contains": "discounting gain logarithmically"
+  },
+  {
+    "question": "Which metric averages the inverse of the position of the earliest right answer across all queries?",
+    "answer_contains": "first correct result"
+  },
+  {
+    "question": "What is the problem called when users and documents describe the same idea with different words?",
+    "answer_contains": "vocabulary mismatch"
+  },
+  {
+    "question": "Which kind of model reads the question and the passage together and is therefore reserved for re-ordering a short list?",
+    "answer_contains": "scores the pair jointly"
+  },
+  {
+    "question": "Which technique combines keyword and embedding result lists using only positions, not scores?",
+    "answer_contains": "constant is commonly set to sixty"
+  },
+  {
+    "question": "Which approximate index navigates from sparse upper levels down to a dense bottom level to find close vectors?",
+    "answer_contains": "multi-layer graph"
+  },
+  {
+    "question": "Why do we let neighbouring passages share some text when splitting documents?",
+    "answer_contains": "cutting an answer in half"
+  },
+  {
+    "question": "What mistake inflates scores when preprocessing is fitted on all data before the train-test split?",
+    "answer_contains": "sneaks into training"
+  },
+  {
+    "question": "Which oversampling method synthesises new examples of the rare class?",
+    "answer_contains": "SMOTE"
+  },
+  {
+    "question": "Which scaling method centres a feature by subtracting its mean and rescales by its spread?",
+    "answer_contains": "divides by the standard deviation"
+  },
+  {
+    "question": "How can a categorical column such as city be turned into numeric input without implying any ordering?",
+    "answer_contains": "binary columns"
+  },
+  {
+    "question": "Which table reveals which classes the model confuses with one another?",
+    "answer_contains": "mixed up"
+  },
+  {
+    "question": "Which metric equals the chance that a randomly chosen positive example gets a higher score than a random negative?",
+    "answer_contains": "random positive is scored higher"
+  },
+  {
+    "question": "Which tuning approach draws settings randomly instead of trying all of them?",
+    "answer_contains": "samples combinations at random"
+  },
+  {
+    "question": "Which open-source tool records parameters, metrics and artifacts for each training run?",
+    "answer_contains": "open-source platform"
+  },
+  {
+    "question": "Which tool bundles an app and its dependencies so it runs identically on every machine?",
+    "answer_contains": "container image"
+  },
+  {
+    "question": "Which Python framework validates incoming requests through annotations and auto-generates interactive docs?",
+    "answer_contains": "type hints"
+  },
+  {
+    "question": "What is the gradual loss of quality of a deployed model as real-world data shifts called?",
+    "answer_contains": "slowly degrades"
+  },
+  {
+    "question": "Which practices make experiments repeatable, such as fixing seeds and freezing dependency versions?",
+    "answer_contains": "pin library versions"
+  }
 ]
