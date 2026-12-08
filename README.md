@@ -1,3 +1,11 @@
+---
+title: RAG Document QA
+emoji: 📄
+sdk: streamlit
+app_file: streamlit_app.py
+---
+
+
 # 📄 RAG Document Q&A: Hybrid Retrieval with Citations
 
 Upload PDFs / text files and ask questions. Answers are generated **only from your documents** and come with numbered source citations (file + page).
